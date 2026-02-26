@@ -1,0 +1,11 @@
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\bin\Debug\Zad2_Kaigorodov.exe.config
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\bin\Debug\Zad2_Kaigorodov.exe
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\bin\Debug\Zad2_Kaigorodov.pdb
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.csproj.AssemblyReference.cache
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.Form1.resources
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.Properties.Resources.resources
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.csproj.GenerateResource.cache
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.csproj.CoreCompileInputs.cache
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.exe
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.pdb
+C:\Users\exc\Desktop\Zad2_Kaigorodov\Zad2_Kaigorodov\obj\Debug\Zad2_Kaigorodov.exe.config

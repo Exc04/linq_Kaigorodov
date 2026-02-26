@@ -1,0 +1,14 @@
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\bin\Debug\net8.0\Zad1_Kaigorodov.exe
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\bin\Debug\net8.0\Zad1_Kaigorodov.deps.json
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\bin\Debug\net8.0\Zad1_Kaigorodov.runtimeconfig.json
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\bin\Debug\net8.0\Zad1_Kaigorodov.dll
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\bin\Debug\net8.0\Zad1_Kaigorodov.pdb
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\Zad1_Kaigorodov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\Zad1_Kaigorodov.AssemblyInfoInputs.cache
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\Zad1_Kaigorodov.AssemblyInfo.cs
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\Zad1_Kaigorodov.csproj.CoreCompileInputs.cache
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\Zad1_Kaigorodov.dll
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\refint\Zad1_Kaigorodov.dll
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\Zad1_Kaigorodov.pdb
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\Zad1_Kaigorodov.genruntimeconfig.cache
+C:\Users\exc\Desktop\Zad1_Kaigorodov\Zad1_Kaigorodov\obj\Debug\net8.0\ref\Zad1_Kaigorodov.dll
